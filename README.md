@@ -36,4 +36,10 @@ Hi, I'm Mike. This is a collection of things I've built, with screenshots and sh
 <!-- Optional: a simple list once there are more than ~6 projects. Newest first. -->
 | Project | What it is | Tech | Year |
 |---|---|---|---|
-| [Project name](projects/_template/) | One-line summary | Tech, Tech | 2024 |
+| [Socialive](projects/socialive/) | Studio, Guest, Portal, Booth, Editor, Catalyst | | |
+| [ClubcastLIVE](projects/clubcastlive/) | Venue App, Encoder | | |
+| [Mixify](projects/mixify/) | Live Event page, DJ app, Mobile app | | |
+| [BreakoutBand](projects/breakoutband/) | Beatmaker, Vocal Booth | | |
+| [AccountsPortal](projects/accountsportal/) | | | |
+| [eSession](projects/esession/) | | | |
+| [Speakerheart](projects/speakerheart/) | | | |
