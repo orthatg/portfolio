@@ -1,7 +1,15 @@
 # Portfolio
 
-<!-- One or two sentences: who you are, what kind of work you do, what you're looking for. -->
-Hi, I'm Mike. This is a collection of things I've built, with screenshots and short write-ups of the problem, my role, and the result.
+I'm a front-end engineering leader who has spent 16 years building browser-based creative and live-video tools, from a 2010 online beat maker to an enterprise video platform used by Fortune 500 companies. Across four products at one company (BreakoutBand, Mixify, ClubcastLIVE and Socialive), each generation was built on the technology of the one before. I've stayed hands-on throughout: I wrote the 30 fps Canvas compositor behind Socialive Studio and am a named co-inventor on its patent application. As Director of Engineering for Front-End from 2020, I kept weekly releases going across about 8 applications through years of staff reductions, and in 2026 led the team that built Catalyst, Socialive's AI video product.
+
+### How it connects
+
+| Year | Product | What carried forward |
+|---|---|---|
+| 2010 | **[BreakoutBand](projects/breakoutband/)** | Recording and mixing audio in the browser |
+| 2013 | **[Mixify](projects/mixify/)** | Live DJ audio streams to rooms of 2,000+ listeners |
+| 2015 | **[ClubcastLIVE](projects/clubcastlive/)** | Live video from DJs into clubs; the encoder that later powered Socialive |
+| 2017 | **[Socialive](projects/socialive/)** | Browser-based broadcast studio, editor and AI video tools for enterprises |
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [GitHub](https://github.com/orthatg)
 
@@ -36,10 +44,10 @@ Hi, I'm Mike. This is a collection of things I've built, with screenshots and sh
 <!-- Optional: a simple list once there are more than ~6 projects. Newest first. -->
 | Project | What it is | Tech | Year |
 |---|---|---|---|
-| [Socialive](projects/socialive/) | Studio, Guest, Portal, Booth, Editor, Catalyst | | |
-| [ClubcastLIVE](projects/clubcastlive/) | Venue App, Encoder | | |
-| [Mixify](projects/mixify/) | Live Event page, DJ app, Mobile app | | |
-| [BreakoutBand](projects/breakoutband/) | Beatmaker, Vocal Booth | | |
+| [Socialive](projects/socialive/) | Enterprise video platform: browser broadcast studio, transcript-based editor, recording, guest and AI tools | React, Redux, JavaScript, Canvas, WebRTC | 2017–2026 |
+| [ClubcastLIVE](projects/clubcastlive/) | Live-streamed DJ sets into other clubs, with a multi-venue video wall, social screens and a desktop encoder | Java/JavaFX, Adobe AIR, RTMP, HLS, WebRTC | 2015 |
+| [Mixify](projects/mixify/) | Social community built around live DJ audio streams, up to 2,000+ listeners per room | Flex, JavaScript, PHP | 2013 |
+| [BreakoutBand](projects/breakoutband/) | Browser-based beat maker and vocal booth for recording and mixing songs | Flex | 2010 |
 | [AccountsPortal](projects/accountsportal/) | | | |
 | [eSession](projects/esession/) | | | |
 | [Speakerheart](projects/speakerheart/) | | | |
