@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| **When** | <!-- e.g. 2008 – 2010 --> |
-| **My role** | <!-- e.g. Flex Developer, consultant --> |
+| **When** | 2009 – 2010 |
+| **My role** | Senior Flex Developer |
 | **Clients** | T-Mobile, Deloitte |
-| **Tech** | <!-- e.g. Flex, ActionScript --> |
+| **Tech** | Flex |
 
 > The client projects from this role are confidential, so this page has no screenshots and only a high-level description.
 

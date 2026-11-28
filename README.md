@@ -51,4 +51,4 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 | [AccountsPortal](projects/accountsportal/) | | | |
 | [eSession](projects/esession/) | | | |
 | [Speakerheart](projects/speakerheart/) | | | |
-| [Universal Mind](projects/universal-mind/) | Consulting: confidential client applications for T-Mobile and Deloitte | | |
+| [Universal Mind](projects/universal-mind/) | Consulting: confidential client applications for T-Mobile and Deloitte | Flex | 2009–2010 |
