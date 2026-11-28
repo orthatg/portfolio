@@ -1,77 +1,56 @@
 # Mixify
 
-**One-line summary of what it is.**
+**An online social community built around live DJ audio streams, where a single room could hold 2,000+ listeners at once.**
 
 | | |
 |---|---|
-| **When** | 2023 – 2024 |
-| **My role** | e.g. Solo developer / Frontend lead on a team of 4 |
-| **Tech** | e.g. React, TypeScript, Node, Postgres |
-| **Links** | [Live site](https://example.com) · [Code](https://github.com/orthatg/REPO) <!-- or: "Private / under NDA" --> |
+| **When** | ~2013 – 2015 |
+| **My role** | Senior Software Engineer → Lead Interactive Engineer, reporting to the CEO |
+| **Tech** | Flex, JavaScript, PHP |
+| **Links** | Code is private |
 
-<img src="media/hero.png" alt="Main screen of Mixify" width="100%">
-<sub><i>Caption: what this screen is and what to notice.</i></sub>
+<!-- HERO IMAGE: add media/hero.png, then uncomment
+<img src="media/hero.png" alt="A Mixify live event room with the animated crowd" width="100%">
+<sub><i>Caption.</i></sub>
+-->
 
 ## The problem
 
-<!-- 1–3 sentences. Who had the problem, and why it mattered. -->
+DJs wanted to play live sets online to a real audience, and listeners wanted the feel of being in the crowd rather than playing a stream alone.
 
 ## What I did
 
-<!-- Your part, not the team's. 3–5 bullets, start each with a verb. -->
-- Built ...
-- Designed ...
-- Reduced ...
+- **Built the animated, interactive "crowd"**: listeners' profile pictures bounced and reacted to the music in the room, powered by a custom particle system I wrote.
+- **Built the front end in Flex and JavaScript** for rooms with 2,000+ concurrent listeners.
+- **Learned PHP and went full-stack**: wrote service controllers and designed database schemas.
 
 ## Result
 
-<!-- Numbers if you have them (users, time saved, performance), otherwise concrete outcomes. -->
-
-## How it works
-
-<!-- Optional, but this is where you show the engineering: architecture, interesting decisions, trade-offs.
-     A simple diagram or a short code snippet goes a long way. -->
+- Live DJ rooms reached 2,000+ concurrent listeners.
+- The live-streaming work led directly to [ClubcastLIVE](../clubcastlive/).
 
 ## Products
-
-<!-- One short section per product: what it did, your part, 1–2 captioned screenshots.
-     Name images with a prefix, e.g. media/studio-1.png -->
 
 ### Live Event page
 
 <!-- What it was and what you built. -->
 
-<img src="media/live-event-page-1.png" alt="Mixify Live Event page" width="100%">
-<sub><i>Caption.</i></sub>
+<!-- <img src="media/live-event-page-1.png" alt="Mixify Live Event page" width="100%">
+<sub><i>Caption.</i></sub> -->
 
 ### DJ app
 
 <!-- What it was and what you built. -->
 
-<img src="media/dj-app-1.png" alt="Mixify DJ app" width="100%">
-<sub><i>Caption.</i></sub>
+<!-- <img src="media/dj-app-1.png" alt="Mixify DJ app" width="100%">
+<sub><i>Caption.</i></sub> -->
 
 ### Mobile app
 
 <!-- What it was and what you built. -->
 
-<img src="media/mobile-app-1.png" alt="Mixify Mobile app" width="100%">
-<sub><i>Caption.</i></sub>
-
-## More screenshots
-
-<img src="media/screenshot-1.png" alt="Description" width="100%">
-<sub><i>Caption.</i></sub>
-
-<img src="media/screenshot-2.png" alt="Description" width="100%">
-<sub><i>Caption.</i></sub>
-
-<!-- Side-by-side (e.g. mobile views or before/after):
-<table><tr>
-  <td><img src="media/before.png" alt="Before" width="100%"><br><sub>Before</sub></td>
-  <td><img src="media/after.png" alt="After" width="100%"><br><sub>After</sub></td>
-</tr></table>
--->
+<!-- <img src="media/mobile-app-1.png" alt="Mixify Mobile app" width="100%">
+<sub><i>Caption.</i></sub> -->
 
 ---
 
