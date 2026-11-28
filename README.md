@@ -45,6 +45,9 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 | Project | What it is | Tech | Year |
 |---|---|---|---|
 | [Socialive](projects/socialive/) | Enterprise video platform: browser broadcast studio, transcript-based editor, recording, guest and AI tools | React, Redux, JavaScript, Canvas, WebRTC | 2017–2026 |
+| ↳ [Studio](projects/socialive/studio/) | Browser-based broadcast production; wrote the 30 fps Canvas compositor; patent application co-inventor | JavaScript, React, Canvas, WebRTC | 2017–2026 |
+| ↳ [Editor](projects/socialive/editor/) | Transcript-based video editor with AI enhancements | React, ffmpeg pipelines | |
+| ↳ [Catalyst](projects/socialive/catalyst/) | Socialive's AI video product; managed the team and built prototypes | React, MCP, MediaBunny | 2026 |
 | [ClubcastLIVE](projects/clubcastlive/) | Live-streamed DJ sets into other clubs, with a multi-venue video wall, social screens and a desktop encoder | Java/JavaFX, Adobe AIR, RTMP, HLS, WebRTC | 2015 |
 | [Mixify](projects/mixify/) | Social community built around live DJ audio streams, up to 2,000+ listeners per room | Flex, JavaScript, PHP | 2013 |
 | [BreakoutBand](projects/breakoutband/) | Browser-based beat maker and vocal booth for recording and mixing songs | Flex | 2010 |
