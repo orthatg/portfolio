@@ -13,7 +13,7 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 | 2015 | **[ClubcastLIVE](projects/clubcastlive/)** | Live video from DJs into clubs; the encoder that later powered Socialive |
 | 2017 | **[Socialive](projects/socialive/)** | Browser-based broadcast studio, editor and AI video tools for enterprises |
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [GitHub](https://github.com/orthatg)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/mike-orth-eng) · [GitHub](https://github.com/orthatg)
 
 ##### _New portfolio, still gathering older screenshots and summaries_
 ---
