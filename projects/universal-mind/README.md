@@ -11,13 +11,11 @@
 
 > The client projects from this role are confidential, so this page has no screenshots and only a high-level description.
 
-## T-Mobile
+## Client work
 
-<!-- A few words: what kind of application it was, who used it, and what you built. -->
+Flex applications for T-Mobile and Deloitte. The details are confidential.
 
-## Deloitte
-
-Client project; details are confidential.
+<!-- T-Mobile: a few words on what kind of application it was, who used it, and what you built. -->
 
 ---
 

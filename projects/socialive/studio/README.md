@@ -36,9 +36,8 @@ The interface, as described in the patent application:
 
 All mixing happens in a Canvas in the browser at 30 fps, so what the producer sees is exactly what gets streamed. The composited output goes to a backend service that records it to MP4, and the recording lands in the user's library in Portal.
 
-## Screenshots
-
-<!-- <img src="media/studio-1.png" alt="Description" width="100%">
+<!-- ## Screenshots
+<img src="media/studio-1.png" alt="Description" width="100%">
 <sub><i>Caption.</i></sub> -->
 
 ---

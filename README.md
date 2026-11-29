@@ -2,8 +2,6 @@
 
 I'm a front-end engineering leader who has spent 16 years building browser-based creative and live-video tools, from a 2010 online beat maker to an enterprise video platform used by Fortune 500 companies. Across four products at one company (BreakoutBand, Mixify, ClubcastLIVE and Socialive), each generation was built on the technology of the one before. I've stayed hands-on throughout: I wrote the 30 fps Canvas compositor behind Socialive Studio and am a named co-inventor on its patent application. As Director of Engineering for Front-End from 2020, I kept weekly releases going across about 8 applications through years of staff reductions, and in 2026 led the team that built [Catalyst](projects/socialive/catalyst/), Socialive's AI video product.
 
-
-
 ### How it connects
 
 | Year | Product | What carried forward |
@@ -59,7 +57,10 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 | [ClubcastLIVE](projects/clubcastlive/) | Live-streamed DJ sets into other clubs, with a multi-venue video wall, social screens and a desktop encoder | Java/JavaFX, Adobe AIR, RTMP, HLS, WebRTC | 2015 |
 | [Mixify](projects/mixify/) | Social community built around live DJ audio streams, up to 2,000+ listeners per room | Flex, JavaScript, PHP | 2013 |
 | BreakoutBand | Browser-based beat maker and vocal booth for recording and mixing songs | Flex | 2010 |
+| Universal Mind | Consulting: confidential client applications for T-Mobile and Deloitte | Flex | 2009–2010 |
+
+<!-- Not filled in yet:
 | AccountsPortal | | | |
 | eSession | | | |
 | Speakerheart | | | |
-| Universal Mind | Consulting: confidential client applications for T-Mobile and Deloitte | Flex | 2009–2010 |
+-->

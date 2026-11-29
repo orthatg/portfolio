@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| **When** | Started May 2026, Still in private beta |
+| **When** | Started May 2026; still in private beta |
 | **My role** | Director of Engineering, Front-End: managed the team, built prototypes |
-| **Tech** | JavaScript, React, MCP servers, MediaBunny, Claude, Claude Code
-| **Links** | [Announcement](https://socialive.us/catalyst) <!-- replace with the announcement page URL --> · Code is private |
+| **Tech** | JavaScript, React, MCP servers, MediaBunny, Claude, Claude Code |
+| **Links** | [Announcement](https://socialive.us/catalyst) · Code is private |
 
 <!-- HERO IMAGE: add media/hero.png, then uncomment
 <img src="media/hero.png" alt="Catalyst by Socialive" width="100%">
@@ -24,9 +24,8 @@
 - **Formed a cross-functional tiger team** of individual contributors from design, front-end and QA, later adding Platform engineers, to speed up development and close communication gaps.
 - **Oversaw the team's use of MediaBunny** for frame-accurate video export in the browser.
 
-## Screenshots
-
-<!-- <img src="media/catalyst-1.png" alt="Description" width="100%">
+<!-- ## Screenshots
+<img src="media/catalyst-1.png" alt="Description" width="100%">
 <sub><i>Caption.</i></sub> -->
 
 ---

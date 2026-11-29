@@ -1,6 +1,6 @@
 # Cat Dash
 
-**A live dashboard for my two cats: litter box, RFID feeders and robot vacuum in one place, with forecasts and per-cat insights the vendor apps don't offer.** Next: have roomba run a quick litter sweep after several visits.
+**A live dashboard for my two cats: litter box, RFID feeders and robot vacuum in one place, with forecasts and per-cat insights the vendor apps don't offer.**
 
 | | |
 |---|---|
@@ -33,7 +33,9 @@ Each device in the house has its own app: the Litter-Robot, two Petlibro feeders
 
 ## What's next
 
-Alerts (drawer nearly full, no clean cycle while cats are visiting, feeder blocked), and sending only what changed over the live stream instead of the full snapshot.
+- Have the Roomba run a quick litter sweep after several litter box visits.
+- Alerts: drawer nearly full, no clean cycle while cats are visiting, feeder blocked.
+- Send only what changed over the live stream instead of the full snapshot.
 
 ---
 

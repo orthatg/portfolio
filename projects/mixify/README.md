@@ -40,17 +40,14 @@ DJs wanted to play live sets online to a real audience, and listeners wanted the
 
 ### DJ app
 
-<!-- What it was and what you built. -->
-Browser-based DJ booth. It featured two virtual decks that pulled tracks from SoundCloud or Mixify uploads, complete with beatmatching, samples, and mix effects (lo-fi, phaser, etc)
+Browser-based DJ booth. It featured two virtual decks that pulled tracks from SoundCloud or Mixify uploads, complete with beatmatching, samples and mix effects (lo-fi, phaser, etc.).
 
-<img src="/media/mixify-mixer.jpg" alt="Mixify DJ app" width="100%">
+<img src="media/mixify-mixer.jpg" alt="Mixify DJ app" width="100%">
 <sub><i>Screenshot of interface</i></sub>
 
-### Mobile app
-
-<!-- What it was and what you built. -->
-
-<!-- <img src="media/mobile-app-1.png" alt="Mixify Mobile app" width="100%">
+<!-- ### Mobile app
+     What it was and what you built.
+<img src="media/mobile-app-1.png" alt="Mixify Mobile app" width="100%">
 <sub><i>Caption.</i></sub> -->
 
 ---

@@ -34,9 +34,8 @@ Traditional timeline editors are slow and intimidating for people who aren't vid
 
 AI enhancements trigger ffmpeg-based microservice pipelines on the backend, which call GPU-accelerated AI enhancement services. Finished videos go back into the user's library in Portal.
 
-## Screenshots
-
-<!-- <img src="media/editor-1.png" alt="Description" width="100%">
+<!-- ## Screenshots
+<img src="media/editor-1.png" alt="Description" width="100%">
 <sub><i>Caption.</i></sub> -->
 
 ---
