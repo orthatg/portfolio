@@ -34,7 +34,7 @@ DJs wanted to play live sets online to a real audience, and listeners wanted the
 <!-- What it was and what you built. -->
 
 <img src="media/mixify-beta.jpg" alt="Mixify Live Event page" width="100%">
-<div><i>Live DJ Stream. Live video for </i></div>
+<sub><i>The live event page during the Mixify beta: the DJ's profile on an illustrated beach stage, with a crowd of cartoon avatars standing in for the listeners.</i></sub>
 
 ### DJ app
 
