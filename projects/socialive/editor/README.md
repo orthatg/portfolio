@@ -9,10 +9,8 @@
 | **Tech** | JavaScript, React, Redux, ffmpeg-based microservice pipelines, GPU-accelerated AI enhancement services |
 | **Links** | Code is private |
 
-<!-- HERO IMAGE: add media/hero.png, then uncomment
-<img src="media/hero.png" alt="Socialive Editor showing transcript-based editing" width="100%">
-<sub><i>Caption.</i></sub>
--->
+<img src="../media/socialive-editor.png" alt="Socialive Editor with a transcript on the left, scenes across the top and a waveform timeline below" width="100%">
+<sub><i>Editing by transcript: struck-through lines on the left are cut from the video. Branded intro and outro scenes run across the top, and the waveform timeline below shows the selected clip.</i></sub>
 
 ## The problem
 

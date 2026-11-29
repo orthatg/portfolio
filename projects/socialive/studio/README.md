@@ -9,10 +9,8 @@
 | **Tech** | JavaScript, React, Redux, Canvas, Web Audio API, WebRTC, browser video/media APIs |
 | **Links** | Patent application [US 2021/0314665 A1](https://patents.google.com/patent/US20210314665A1/) (co-inventor) · Code is private |
 
-<!-- HERO IMAGE: add media/hero.png, then uncomment
-<img src="media/hero.png" alt="Socialive Studio with sources, timeline, preview and live windows" width="100%">
-<sub><i>Caption.</i></sub>
--->
+<img src="../media/socialive-studio.png" alt="Socialive Studio with live sources, scenes, a preview of a three-person layout and livestream destinations" width="100%">
+<sub><i>Studio mid-production: live sources on the left, the run of scenes across the top, a preview of the next shot in a three-person branded layout, and the livestream destinations and output settings on the right.</i></sub>
 
 ## The problem
 

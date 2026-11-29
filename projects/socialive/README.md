@@ -17,12 +17,12 @@ Socialive grew out of the encoder and streaming technology from [ClubcastLIVE](.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <!-- <a href="studio/"><img src="studio/media/hero.png" alt="Studio" width="100%"></a><br> -->
+      <a href="studio/"><img src="media/socialive-studio.png" alt="Socialive Studio" width="100%"></a><br>
       <b><a href="studio/">Studio →</a></b>
       <br><sub>Browser-based broadcast production. I led and built all of the UI, wrote the 30 fps Canvas compositor, and am a co-inventor on its patent application.</sub>
     </td>
     <td width="33%" valign="top">
-      <!-- <a href="editor/"><img src="editor/media/hero.png" alt="Editor" width="100%"></a><br> -->
+      <a href="editor/"><img src="media/socialive-editor.png" alt="Socialive Editor" width="100%"></a><br>
       <b><a href="editor/">Editor →</a></b>
       <br><sub>Edit video by editing its transcript, with AI enhancements. The biggest project on the platform; I oversaw its architecture and roadmap.</sub>
     </td>
@@ -34,13 +34,25 @@ Socialive grew out of the encoder and streaming technology from [ClubcastLIVE](.
   </tr>
 </table>
 
-**Also on the platform:**
-- **Portal:** the central content library and the launch point for every other app.
-- **Guest (Greenroom):** invited guests join a live stream or recording from a link, and producers guide the session.
+### Also on the platform
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="media/socialive-portal-home.png" alt="Socialive Portal home screen" width="100%">
+      <br><b>Portal</b>
+      <br><sub>The central content library and the launch point for every other app: start a project, invite someone to record, or open the Recording Booth.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="media/socialive-greenroom.png" alt="Socialive Guest view with live and backstage participants" width="100%">
+      <br><b>Guest (Greenroom)</b>
+      <br><sub>Invited guests join from a link. Producers move people between backstage and live, and can record the session.</sub>
+    </td>
+  </tr>
+</table>
+
 - **Recording Booth:** one person records themselves, with or without screen share.
 - **2 video compositing applications** my team was responsible for.
-
-<!-- Screenshots for Portal, Guest and Booth go in media/ (portal-1.png, guest-1.png, booth-1.png). -->
 
 ## Leading the team
 

@@ -24,9 +24,9 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="projects/_template/"><img src="projects/_template/media/hero.png" alt="Project name" width="100%"></a>
-      <br><b><a href="projects/_template/">Project name</a></b>
-      <br><sub>One-line summary · Tech, Tech · 2024</sub>
+      <a href="projects/socialive/studio/"><img src="projects/socialive/media/socialive-studio.png" alt="Socialive Studio" width="100%"></a>
+      <br><b><a href="projects/socialive/studio/">Socialive Studio</a></b>
+      <br><sub>Browser-based broadcast production · JavaScript, React, Canvas · 2017–2026</sub>
     </td>
     <td width="33%" valign="top">
       <!-- next project -->
