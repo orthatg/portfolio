@@ -1,4 +1,4 @@
-# Catalyst by Socialive
+# [Catalyst](https://socialive.us/catalyst) by Socialive
 
 **Socialive's AI video product, announced in September 2026.**
 
