@@ -34,7 +34,9 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
       <br><sub>Live dashboard for a smart litter box, RFID feeders and Roomba · Python, FastAPI, JavaScript · 2026</sub>
     </td>
     <td width="33%" valign="top">
-      <!-- next project -->
+      <a href="projects/socialive/editor/"><img src="projects/socialive/media/socialive-editor.png" alt="Socialive Editor" width="100%"></a>
+      <br><b><a href="projects/socialive/editor/">Socialive Editor</a></b>
+      <br><sub>Edit video by editing its transcript, with AI enhancements · React, ffmpeg pipelines</sub>
     </td>
   </tr>
 </table>

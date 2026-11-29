@@ -9,10 +9,8 @@
 | **Tech** | Java, JavaFX, Adobe AIR, Janus, RTMP, HLS, WebRTC |
 | **Links** | Patent application [US 2015/0373072 A1](https://patents.google.com/patent/US20150373072A1/) · Code is private |
 
-<!-- HERO IMAGE: add media/hero.png, then uncomment
-<img src="media/hero.png" alt="ClubcastLIVE venue app showing several live feeds" width="100%">
-<sub><i>Caption.</i></sub>
--->
+<img src="media/ClubcastLive-Broadcaster.png" alt="ClubcastLIVE BroadcasterPro with media assets, live sources, preview, run of show and live stream monitor" width="100%">
+<sub><i>BroadcasterPro, the desktop streaming app, while broadcasting: recorded media and live venue feeds at the top, a preview on the right, the run of show along the bottom, and the live stream monitor showing what's on air. The same sources, run-of-show, preview and live layout later became the core of <a href="../socialive/studio/">Socialive Studio</a>.</i></sub>
 
 ## The problem
 
@@ -45,12 +43,12 @@ An Adobe AIR desktop app for clubs. It showed several live video feeds at once, 
 
 **My part:** built and maintained it.
 
-<!-- <img src="media/venue-app-1.png" alt="ClubcastLIVE Venue App" width="100%">
-<sub><i>Caption.</i></sub> -->
+<img src="media/ClubcastLive-Player.png" alt="ClubcastLIVE venue app with chat, social feeds and live venue feeds assigned to screens" width="100%">
+<sub><i>The venue app: chat between venues on the left, and on the right the available sources (hashtag feeds from Twitter and Instagram, and live venue feeds) dragged onto the club's screens, marked A and B.</i></sub>
 
-### Encoder
+### BroadcasterPro and the Encoder
 
-The live audio/video encoder that DJs ran to stream their sets.
+BroadcasterPro (shown at the top of this page) was the full desktop streaming app for Mac and PC, built in Java and JavaFX. It was later slimmed down into a small encoder application that DJs ran to stream their sets.
 
 **My part:** all of the UI, hands-on work in Janus and the Java modules, backend design, and the A/V sync debugging.
 
