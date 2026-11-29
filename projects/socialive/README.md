@@ -44,7 +44,7 @@ Socialive grew out of the encoder and streaming technology from [ClubcastLIVE](.
       <br><sub>The central content library and the launch point for every other app: start a project, invite someone to record, or open the Recording Booth.</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="media/socialive-greenroom.png" alt="Socialive Guest view with live and backstage participants" width="100%">
+      <img src="media/socialive-greenroom.jpg" alt="Socialive Guest view with live and backstage participants" width="100%">
       <br><b>Guest (Greenroom)</b>
       <br><sub>Invited guests join from a link. Producers move people between backstage and live, and can record the session.</sub>
     </td>
