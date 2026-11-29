@@ -2,6 +2,8 @@
 
 I'm a front-end engineering leader who has spent 16 years building browser-based creative and live-video tools, from a 2010 online beat maker to an enterprise video platform used by Fortune 500 companies. Across four products at one company (BreakoutBand, Mixify, ClubcastLIVE and Socialive), each generation was built on the technology of the one before. I've stayed hands-on throughout: I wrote the 30 fps Canvas compositor behind Socialive Studio and am a named co-inventor on its patent application. As Director of Engineering for Front-End from 2020, I kept weekly releases going across about 8 applications through years of staff reductions, and in 2026 led the team that built [Catalyst](projects/socialive/catalyst/), Socialive's AI video product.
 
+
+
 ### How it connects
 
 | Year | Product | What carried forward |
@@ -13,6 +15,7 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [GitHub](https://github.com/orthatg)
 
+##### _New portfolio, still gathering older screenshots and summaries_
 ---
 
 ## Featured work
