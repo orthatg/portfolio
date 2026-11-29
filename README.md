@@ -7,7 +7,7 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 | Year | Product | What carried forward |
 |---|---|---|
 | 2010 | **BreakoutBand** | Recording and mixing audio in the browser |
-| 2013 | **[Mixify](projects/mixify/)** | Live DJ audio streams to rooms of 2,000+ listeners |
+| 2012 | **[Mixify](projects/mixify/)** | Live DJ audio streams to rooms of 2,000+ listeners |
 | 2015 | **[ClubcastLIVE](projects/clubcastlive/)** | Live video from DJs into clubs; the encoder that later powered Socialive |
 | 2017 | **[Socialive](projects/socialive/)** | Browser-based broadcast studio, editor and AI video tools for enterprises |
 
@@ -55,7 +55,7 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 | ↳ [Editor](projects/socialive/editor/) | Transcript-based video editor with AI enhancements | React, ffmpeg pipelines | |
 | ↳ [Catalyst](projects/socialive/catalyst/) | Socialive's AI video product; managed the team and built prototypes | React, MCP, MediaBunny | 2026 |
 | [ClubcastLIVE](projects/clubcastlive/) | Live-streamed DJ sets into other clubs, with a multi-venue video wall, social screens and a desktop encoder | Java/JavaFX, Adobe AIR, RTMP, HLS, WebRTC | 2015 |
-| [Mixify](projects/mixify/) | Social community built around live DJ audio streams, up to 2,000+ listeners per room | Flex, JavaScript, PHP | 2013 |
+| [Mixify](projects/mixify/) | Social community built around live DJ audio streams, up to 2,000+ listeners per room | Flex, JavaScript, PHP | 2012 |
 | BreakoutBand | Browser-based beat maker and vocal booth for recording and mixing songs | Flex | 2010 |
 | Universal Mind | Consulting: confidential client applications for T-Mobile and Deloitte | Flex | 2009–2010 |
 

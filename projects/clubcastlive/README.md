@@ -20,7 +20,7 @@ Clubs wanted to bring big-name DJ sets and other venues' crowds onto their own s
 
 - **Learned Java quickly and built a desktop streaming app for Mac and PC**, with a JavaFX UI and the business logic and video playback in Java. We later slimmed it down into a small encoder application.
 - **Owned all of the UI for the live encoder** and helped design its backend. I'm a named co-inventor on its patent application.
-- **Worked hands-on in Janus** for the live encoder and extended its Java modules. <!-- confirm: Janus WebRTC server? -->
+- **Worked hands-on in Janus** for the live encoder and extended its Java modules.
 - **Built and maintained the Adobe AIR venue app**, a multi-venue live video wall and social-screen control system.
 - **Debugged audio/video sync at the packet level**, and partnered with the open-source libav maintainers to diagnose A/V sync defects in the library.
 - **Went on site at live events** to set up streaming gear, run A/V checks and fix A/V and internet problems.

@@ -4,15 +4,13 @@
 
 | | |
 |---|---|
-| **When** | ~2013 – 2015 |
+| **When** | 2012 – ~2015 |
 | **My role** | Senior Software Engineer → Lead Interactive Engineer, reporting to the CEO |
 | **Tech** | Flex, JavaScript, PHP |
 | **Links** | Code is private |
 
-<!-- HERO IMAGE: add media/hero.png, then uncomment
-<img src="media/hero.png" alt="A Mixify live event room with the animated crowd" width="100%">
-<sub><i>Caption.</i></sub>
--->
+<img src="media/Mixify-LiveSession-Tritonal.webp" alt="A Mixify live event with Tritonal: live video on top, the animated crowd of listener avatars below, and chat on the right" width="100%">
+<sub><i>A live event with Tritonal. Below the live video is the animated crowd I built: each listener's avatar bounces with the music and shows their chat messages as speech bubbles. Chat, the attendee list (443 in this room) and the playlist are on the right.</i></sub>
 
 ## The problem
 

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **When** | 2010 – ~2013 |
+| **When** | 2010 – 2012 |
 | **My role** | Senior Flex Developer, reporting to the CEO |
 | **Tech** | Flex |
 | **Links** | Code is private |
