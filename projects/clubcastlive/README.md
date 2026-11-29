@@ -9,7 +9,7 @@
 | **Tech** | Java, JavaFX, Adobe AIR, Janus, RTMP, HLS, WebRTC |
 | **Links** | Patent application [US 2015/0373072 A1](https://patents.google.com/patent/US20150373072A1/) · Code is private |
 
-<img src="media/ClubcastLive-Broadcaster.png" alt="ClubcastLIVE BroadcasterPro with media assets, live sources, preview, run of show and live stream monitor" width="100%">
+<img src="media/ClubcastLive-Broadcaster.jpg" alt="ClubcastLIVE BroadcasterPro with media assets, live sources, preview, run of show and live stream monitor" width="100%">
 <sub><i>BroadcasterPro, the desktop streaming app, while broadcasting: recorded media and live venue feeds at the top, a preview on the right, the run of show along the bottom, and the live stream monitor showing what's on air. The same sources, run-of-show, preview and live layout later became the core of <a href="../socialive/studio/">Socialive Studio</a>.</i></sub>
 
 ## The problem
