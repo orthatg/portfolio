@@ -6,8 +6,8 @@
 |---|---|
 | **When** | 2026 |
 | **My role** | Director of Engineering, Front-End: managed the team, built prototypes |
-| **Tech** | JavaScript, React, MCP servers, MediaBunny (in-browser video export) |
-| **Links** | [Announcement](https://socialive.us) <!-- replace with the announcement page URL --> · Code is private |
+| **Tech** | JavaScript, React, MCP servers, MediaBunny
+| **Links** | [Announcement](https://socialive.us/catalyst) <!-- replace with the announcement page URL --> · Code is private |
 
 <!-- HERO IMAGE: add media/hero.png, then uncomment
 <img src="media/hero.png" alt="Catalyst by Socialive" width="100%">

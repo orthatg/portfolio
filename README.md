@@ -29,7 +29,9 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
       <br><sub>Browser-based broadcast production · JavaScript, React, Canvas · 2017–2026</sub>
     </td>
     <td width="33%" valign="top">
-      <!-- next project -->
+      <a href="projects/cat-dash/"><img src="projects/cat-dash/media/cat-dash-dashboard.png" alt="Cat Dash" width="100%"></a>
+      <br><b><a href="projects/cat-dash/">Cat Dash</a></b>
+      <br><sub>Live dashboard for a smart litter box, RFID feeders and Roomba · Python, FastAPI, JavaScript · 2026</sub>
     </td>
     <td width="33%" valign="top">
       <!-- next project -->
@@ -44,6 +46,7 @@ I'm a front-end engineering leader who has spent 16 years building browser-based
 <!-- Optional: a simple list once there are more than ~6 projects. Newest first. -->
 | Project | What it is | Tech | Year |
 |---|---|---|---|
+| [Cat Dash](projects/cat-dash/) | Personal project: live dashboard for a smart litter box, RFID feeders and Roomba, with forecasts and per-cat insights | Python, FastAPI, SQLite, JavaScript | 2026 |
 | [Socialive](projects/socialive/) | Enterprise video platform: browser broadcast studio, transcript-based editor, recording, guest and AI tools | React, Redux, JavaScript, Canvas, WebRTC | 2017–2026 |
 | ↳ [Studio](projects/socialive/studio/) | Browser-based broadcast production; wrote the 30 fps Canvas compositor; patent application co-inventor | JavaScript, React, Canvas, WebRTC | 2017–2026 |
 | ↳ [Editor](projects/socialive/editor/) | Transcript-based video editor with AI enhancements | React, ffmpeg pipelines | |
