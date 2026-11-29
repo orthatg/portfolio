@@ -5,3 +5,7 @@
 *.mov
 *.webm
 *.mkv
+
+# Local preview tool
+.preview/
+.claude/

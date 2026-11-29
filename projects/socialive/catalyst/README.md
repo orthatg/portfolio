@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| **When** | 2026 |
+| **When** | Started May 2026, Still in private beta |
 | **My role** | Director of Engineering, Front-End: managed the team, built prototypes |
-| **Tech** | JavaScript, React, MCP servers, MediaBunny
+| **Tech** | JavaScript, React, MCP servers, MediaBunny, Claude, Claude Code
 | **Links** | [Announcement](https://socialive.us/catalyst) <!-- replace with the announcement page URL --> · Code is private |
 
 <!-- HERO IMAGE: add media/hero.png, then uncomment

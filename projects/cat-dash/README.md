@@ -1,6 +1,6 @@
 # Cat Dash
 
-**A live dashboard for my two cats: litter box, RFID feeders and robot vacuum in one place, with forecasts and per-cat insights the vendor apps don't offer.**
+**A live dashboard for my two cats: litter box, RFID feeders and robot vacuum in one place, with forecasts and per-cat insights the vendor apps don't offer.** Next: have roomba run a quick litter sweep after several visits.
 
 | | |
 |---|---|
@@ -18,9 +18,8 @@ Each device in the house has its own app: the Litter-Robot, two Petlibro feeders
 
 ## What I did
 
-- **Integrated three device platforms with no official APIs:** the Litter-Robot 4 over a GraphQL websocket, two Petlibro One RFID feeders with a client I wrote myself, and a Roomba i7+ read-only over its local MQTT connection. Each sits behind an adapter that maps it to shared, vendor-neutral models.
+- **Integrated three device platforms with no official APIs:** the Litter-Robot 4 over a GraphQL websocket, two Petlibro One RFID feeders with a client I wrote myself, and a Roomba i7+ over its local MQTT connection. Each sits behind an adapter that maps it to shared, vendor-neutral models.
 - **Worked out data the devices don't report.** The Litter-Robot doesn't log when the drawer is emptied, so Cat Dash detects it from drops in the drawer level history and forecasts the next "empty by" time from the median fill rate of recent cycles.
-- **Identified which cat used the litter box** by matching each weight reading to the nearest cat profile. It agreed with the manufacturer's own matching on all 77 readings where both were available.
 - **Built insights across devices**, such as how often each cat visits the litter box and how much likelier a visit is right after eating than by chance.
 - **Designed the interface**: an attention bar for the most urgent problem, gauges and drawings instead of raw numbers, and a light theme with an optional dark one.
 - **Used Claude Code throughout** for implementation, tests and design iterations, reviewing and directing each change.
